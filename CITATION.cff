@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Glycerol-gated switching between syntrophy and competition in a hypersaline microbial triad: code and results"
+authors:
+  - family-names: "Centeno-Mejía"
+    given-names: "Alex A."
+    affiliation: "Doctorado en Modelamiento Matemático Aplicado, Universidad Católica del Maule, Talca, Chile"
+    email: "alex.centeno@alumnos.ucm.cl"
+  - family-names: "Baldera-Moreno"
+    given-names: "Yvan"
+license: MIT
+repository-code: "https://github.com/AlCenme1/Glycerol-Gated-Switching-Hypersaline-Triad"
+date-released: 2026-12-15
+version: 1.0.0

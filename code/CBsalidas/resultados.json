@@ -1,0 +1,601 @@
+{
+ "Y_S": 0.19106699751861045,
+ "Y_H": 0.15972222222222224,
+ "D_dagger": Infinity,
+ "conv_max_abs_diff": 6.46126911085787e-07,
+ "min_state": 0.0,
+ "base": {
+  "comp_windows": [
+   [
+    32.8,
+    73.8
+   ]
+  ],
+  "frac_comp": 0.11726896157691759,
+  "peak_nS": 4.424531164727584,
+  "day_peak_nS": 36.1,
+  "dominance_day": 182.7797953605099,
+  "crossings_nH_nS": [
+   9.6,
+   182.8
+  ],
+  "eta_neg_windows": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    34.6,
+    339.0
+   ]
+  ],
+  "frac_eta_neg": 0.8695900585630624,
+  "agree_Q_eta": 0.24467933152406798,
+  "max_xD": 1.7790601153299233,
+  "xG_final": 0.06012524574606979,
+  "first_regime": 1,
+  "t_first_comp": 32.75,
+  "xG_at_first_comp": 4.068683533670554,
+  "sint_windows": [
+   [
+    0.0,
+    32.6
+   ],
+   [
+    79.5,
+    350.0
+   ]
+  ]
+ },
+ "agree_by_phase": [
+  {
+   "t0": 0.0,
+   "t1": 32.8,
+   "agree": 0.9954198473282443,
+   "eta_mean": 0.0007157622512393802
+  },
+  {
+   "t0": 32.8,
+   "t1": 78.8,
+   "agree": 0.9130434782608695,
+   "eta_mean": -0.009250768345593663
+  },
+  {
+   "t0": 78.8,
+   "t1": 350.0,
+   "agree": 0.04055299539170507,
+   "eta_mean": -0.0012808132641484505
+  }
+ ],
+ "dominance_day_600": 182.7798099043871,
+ "D_dagger_rho03": 1.0224719101123598,
+ "rho_min_for_Ddagger": 0.1516666666666667,
+ "elasticities_Gc": {
+  "xD=0.02": {
+   "alpha_S": -0.981,
+   "qG_S": -0.981,
+   "qD_S": 0.981,
+   "K_DS": -0.962,
+   "K_GS": 0.871,
+   "K_I": 0.129
+  },
+  "xD=0.1": {
+   "alpha_S": -0.959,
+   "qG_S": -0.959,
+   "qD_S": 0.959,
+   "K_DS": -0.872,
+   "K_GS": 0.615,
+   "K_I": 0.385
+  },
+  "xD=0.3": {
+   "alpha_S": -0.958,
+   "qG_S": -0.958,
+   "qD_S": 0.958,
+   "K_DS": -0.737,
+   "K_GS": 0.405,
+   "K_I": 0.595
+  }
+ },
+ "mortality_ratio_min_for_dominance": 1.8,
+ "dom_map": {
+  "r_m": [
+   0.7,
+   1.0,
+   1.4,
+   2.0,
+   3.0,
+   4.5,
+   6.7
+  ],
+  "r_mu": [
+   1.0,
+   2.0,
+   3.35,
+   5.0,
+   8.0
+  ],
+  "day": [
+   [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    252.2,
+    590.9,
+    null,
+    null,
+    null
+   ],
+   [
+    124.0,
+    291.9,
+    440.4,
+    555.2,
+    null
+   ],
+   [
+    0.0,
+    173.2,
+    270.5,
+    345.3,
+    431.6
+   ],
+   [
+    0.0,
+    115.2,
+    182.9,
+    241.3,
+    313.7
+   ],
+   [
+    0.0,
+    92.3,
+    127.5,
+    174.2,
+    235.5
+   ]
+  ]
+ },
+ "bloom_map": {
+  "t_bloom": [
+   5,
+   10,
+   15,
+   20,
+   30,
+   45
+  ],
+  "k_r1": [
+   0.05,
+   0.1,
+   0.2,
+   0.4
+  ],
+  "pct_Q_comp": [
+   [
+    8.3,
+    9.2,
+    10.0,
+    10.7,
+    12.0,
+    13.6
+   ],
+   [
+    9.1,
+    10.5,
+    11.7,
+    12.8,
+    14.6,
+    16.6
+   ],
+   [
+    10.3,
+    12.5,
+    14.2,
+    15.6,
+    17.7,
+    20.0
+   ],
+   [
+    12.3,
+    15.2,
+    17.3,
+    18.8,
+    21.1,
+    23.6
+   ]
+  ],
+  "pct_eta_neg": [
+   [
+    86.0,
+    86.3,
+    86.7,
+    87.3,
+    88.7,
+    90.1
+   ],
+   [
+    86.1,
+    86.5,
+    86.9,
+    87.4,
+    83.2,
+    79.5
+   ],
+   [
+    86.3,
+    86.5,
+    81.5,
+    76.4,
+    72.5,
+    71.6
+   ],
+   [
+    86.2,
+    76.1,
+    70.8,
+    67.8,
+    64.5,
+    63.7
+   ]
+  ]
+ },
+ "stochastic": {
+  "n": 100,
+  "frac_comp_median": 0.16309625821193943,
+  "frac_comp_range": [
+   0.11053984575835475,
+   0.20108540417023707
+  ],
+  "n_with_late_dominance": 0
+ },
+ "prcc": {
+  "frac_comp": {
+   "k_r1": 0.329,
+   "t_bloom": 0.388,
+   "k_r3": -0.25,
+   "k_r4": 0.661,
+   "k_r16": -0.502,
+   "alpha_S": -0.812,
+   "K_GS": -0.253,
+   "K_DS": -0.821,
+   "K_I": 0.241,
+   "rho": 0.486,
+   "k_r14": -0.88,
+   "qG_H": -0.123,
+   "beta_H": -0.007,
+   "k_r15": 0.639,
+   "k_r8": 0.084
+  },
+  "t_first_comp": {
+   "k_r1": -0.076,
+   "t_bloom": -0.063,
+   "k_r3": 0.37,
+   "k_r4": -0.534,
+   "k_r16": 0.029,
+   "alpha_S": 0.631,
+   "K_GS": 0.184,
+   "K_DS": 0.441,
+   "K_I": -0.188,
+   "rho": -0.707,
+   "k_r14": 0.474,
+   "qG_H": 0.037,
+   "beta_H": -0.046,
+   "k_r15": -0.053,
+   "k_r8": -0.048
+  },
+  "dominance_day": {
+   "k_r1": 0.276,
+   "t_bloom": 0.155,
+   "k_r3": 0.669,
+   "k_r4": -0.545,
+   "k_r16": -0.793,
+   "alpha_S": -0.255,
+   "K_GS": -0.215,
+   "K_DS": -0.402,
+   "K_I": 0.089,
+   "rho": -0.003,
+   "k_r14": -0.942,
+   "qG_H": -0.147,
+   "beta_H": 0.092,
+   "k_r15": 0.823,
+   "k_r8": -0.008
+  },
+  "peak_nS": {
+   "k_r1": 0.894,
+   "t_bloom": 0.873,
+   "k_r3": 0.967,
+   "k_r4": 0.356,
+   "k_r16": -0.835,
+   "alpha_S": 0.302,
+   "K_GS": -0.158,
+   "K_DS": -0.08,
+   "K_I": 0.075,
+   "rho": 0.037,
+   "k_r14": -0.852,
+   "qG_H": -0.045,
+   "beta_H": 0.121,
+   "k_r15": -0.053,
+   "k_r8": 0.077
+  }
+ },
+ "global_outputs": {
+  "frac_comp": {
+   "median": 0.15267066552413594,
+   "q05": 0.01369608683233362,
+   "q95": 0.6960868323336146
+  },
+  "t_first_comp": {
+   "median": 28.85,
+   "q05": 5.885000000000002,
+   "q95": 40.800000000000004
+  },
+  "dominance_day": {
+   "median": 195.27505510623718,
+   "q05": 91.04099522781206,
+   "q95": 400.0
+  },
+  "peak_nS": {
+   "median": 4.498022233572517,
+   "q05": 2.335386181431383,
+   "q95": 10.067481693122096
+  }
+ },
+ "ablations": {
+  "Reference": {
+   "frac_comp": 11.7,
+   "t_first_comp": 32.8,
+   "first_regime": 1.0,
+   "frac_eta_neg": 86.9,
+   "agree": 24.5,
+   "dominance": 182.8
+  },
+  "No repression ($\\rho=1$)": {
+   "frac_comp": 25.4,
+   "t_first_comp": 4.9,
+   "first_regime": 1.0,
+   "frac_eta_neg": 78.0,
+   "agree": 30.8,
+   "dominance": 196.8
+  },
+  "Partial repression ($\\rho=0.3$)": {
+   "frac_comp": 18.5,
+   "t_first_comp": 16.1,
+   "first_regime": 1.0,
+   "frac_eta_neg": 89.2,
+   "agree": 27.8,
+   "dominance": 187.9
+  },
+  "No algal DHA ($k_{r_4}=0$)": {
+   "frac_comp": 0.9,
+   "t_first_comp": 33.7,
+   "first_regime": 1.0,
+   "frac_eta_neg": 61.6,
+   "agree": 37.4,
+   "dominance": 260.2
+  },
+  "High excretion ($\\alpha_S=0.20$)": {
+   "frac_comp": 2.0,
+   "t_first_comp": 33.5,
+   "first_regime": 1.0,
+   "frac_eta_neg": 70.7,
+   "agree": 30.6,
+   "dominance": 154.6
+  },
+  "Hw co-consumption ($k_{r_9}=0.05$)": {
+   "frac_comp": 0.0,
+   "t_first_comp": null,
+   "first_regime": 1.0,
+   "frac_eta_neg": 90.1,
+   "agree": 9.9,
+   "dominance": 141.9
+  },
+  "No $x_M$ loop": {
+   "frac_comp": 11.6,
+   "t_first_comp": 32.8,
+   "first_regime": 1.0,
+   "frac_eta_neg": 86.9,
+   "agree": 24.3,
+   "dominance": 181.6
+  },
+  "Linearized uptake": {
+   "frac_comp": 7.9,
+   "t_first_comp": 3.2,
+   "first_regime": 1.0,
+   "frac_eta_neg": 20.0,
+   "agree": 88.4,
+   "dominance": 161.8
+  }
+ },
+ "substrate_fate_final_pct": {
+  "Assimilated by S. ruber": 76.7,
+  "Assimilated by H. walsbyi": 6.0,
+  "Washed out": 17.3
+ },
+ "biomass_auc": {
+  "S": 307.4931549967761,
+  "H": 87.71741381581752
+ },
+ "pulse_dominance_day": {
+  "No pulse": 182.7798099043871,
+  "Pulse on S. ruber": 166.24192308232816,
+  "Pulse on H. walsbyi": 247.94294762670117
+ },
+ "organizations": {
+  "bloom_reference": [
+   [
+    "N"
+   ],
+   [
+    "N",
+    "nD",
+    "xG",
+    "xD"
+   ],
+   [
+    "N",
+    "nD",
+    "nS",
+    "xG",
+    "xD"
+   ],
+   [
+    "N",
+    "nD",
+    "nH",
+    "xG",
+    "xD",
+    "xM"
+   ],
+   [
+    "N",
+    "nD",
+    "nS",
+    "nH",
+    "xG",
+    "xD",
+    "xM"
+   ]
+  ],
+  "bloom_no_r4_no_Hw_glycerol": [
+   [
+    "N"
+   ],
+   [
+    "N",
+    "nD",
+    "xG"
+   ],
+   [
+    "N",
+    "nD",
+    "nS",
+    "xG",
+    "xD"
+   ],
+   [
+    "N",
+    "nD",
+    "nS",
+    "nH",
+    "xG",
+    "xD",
+    "xM"
+   ]
+  ],
+  "post_bloom": [
+   [],
+   [
+    "N"
+   ]
+  ]
+ },
+ "field": {
+  "scale": 0.0025,
+  "supply": 10,
+  "K_GS_uM": 3.0,
+  "K_I_uM": 2.5,
+  "K_DH_uM": 0.2,
+  "xG0_uM": 30.0,
+  "reference": {
+   "peak_nS_cells_mL": 80059084.01279813,
+   "peak_nH_cells_mL": 50439026.148607254,
+   "xG_max_uM": 30.0,
+   "xD_max_uM": 0.125,
+   "max_Pi": 0.3447841398899929,
+   "max_Lambda": 0.21798330746606792,
+   "first_Pi_ge_1": null,
+   "onset": null,
+   "xG_at_onset_uM": null,
+   "comp_windows": []
+  },
+  "high_algal_DHA": {
+   "peak_nS_cells_mL": 93181851.78026234,
+   "peak_nH_cells_mL": 159778027.69997787,
+   "xG_max_uM": 30.0,
+   "xD_max_uM": 0.6723500485004458,
+   "max_Pi": 3.190351056590666,
+   "max_Lambda": 0.8514578867006037,
+   "first_Pi_ge_1": 6.34,
+   "onset": 8.18,
+   "xG_at_onset_uM": 3.0987362295790373,
+   "comp_windows": [
+    [
+     8.2,
+     43.7
+    ]
+   ]
+  }
+ },
+ "field_grid": {
+  "n": 121,
+  "n_transition": 67,
+  "n_Pi_without_transition": 13,
+  "necessity_holds": true,
+  "lag_median": 0.6500000000000001,
+  "lag_max": 10.15
+ },
+ "lab_criterion": {
+  "Lambda_at_onset": 3.088340144619971,
+  "Pi_at_onset": "inf",
+  "frac_time_Lambda_ge_1_before_onset": 1.0
+ },
+ "field_glycerol_check": {
+  "production_day0_uM_d": 6.25,
+  "production_mean_uM_d": 13.981702382579453,
+  "production_max_uM_d": 29.583314542446633,
+  "xG_mean_uM": 1.1964687678674801,
+  "xG_median_uM": 0.49095363261077696
+ },
+ "loss_bounds": {
+  "coculture_k14=0.045_k15=0.01": {
+   "comp_windows": [
+    [
+     32.8,
+     73.8
+    ]
+   ],
+   "dominance_day": 182.77979536053616
+  },
+  "field_k14=0.045_k15=0.01": {
+   "comp_windows": [],
+   "dominance_day": 95.87483690941158
+  },
+  "coculture_k14=0.02_k15=0.01": {
+   "comp_windows": [
+    [
+     29.1,
+     198.7
+    ]
+   ],
+   "dominance_day": null
+  },
+  "field_k14=0.02_k15=0.01": {
+   "comp_windows": [],
+   "dominance_day": 280.7692325122075
+  },
+  "coculture_k14=0.02_k15=0.006": {
+   "comp_windows": [
+    [
+     29.1,
+     139.0
+    ]
+   ],
+   "dominance_day": 316.7507081614469
+  },
+  "field_k14=0.02_k15=0.006": {
+   "comp_windows": [],
+   "dominance_day": 183.8355873776856
+  }
+ }
+}
